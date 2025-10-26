@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography Workshop Page</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts (Serif + Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'sepia-light': '#F5EFE6', // Light background
+                        'sepia-dark': '#4A2F1D',  // Dark text
+                        'sepia-accent': '#704214', // CTA buttons and accents
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                },
+            },
+        };
+    </script>
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-sepia-light text-sepia-dark font-sans antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-sepia-light/90 backdrop-blur-sm sticky top-0 z-50 shadow-sm">
+        <nav class="container mx-auto max-w-6xl px-4 md:px-6">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Title -->
+                <a href="#home" class="text-xl font-serif font-bold text-sepia-accent">
+                    Photography Workshop
+                </a>
+
+                <!-- Mobile menu button (visible on small screens) -->
+                <button id="nav-toggle" class="md:hidden p-2 rounded-md text-sepia-dark hover:bg-sepia-light/50 focus:outline-none focus:ring-2 focus:ring-sepia-accent" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+                    <!-- Animated hamburger icon -->
+                    <div class="relative w-6 h-6">
+                        <span class="hamburger-line top-0"></span>
+                        <span class="hamburger-line top-[7px]"></span>
+                        <span class="hamburger-line top-[14px]"></span>
+                    </div>
+                </button>
+
+                <!-- Navigation Links (hidden on small screens, shown on md+; when visible on small screens it becomes a vertical list) -->
+                <div id="nav-menu" class="hidden md:block">
+                    <ul class="flex flex-col md:flex-row md:items-center md:space-x-6 space-y-2 md:space-y-0">
+                        <li><a href="#home" class="nav-link text-gray-700 hover:text-sepia-accent transition-colors duration-200">Home</a></li>
+                        <li><a href="#info" class="nav-link text-gray-700 hover:text-sepia-accent transition-colors duration-200">Workshop Info</a></li>
+                        <li><a href="#gallery" class="nav-link text-gray-700 hover:text-sepia-accent transition-colors duration-200">Gallery</a></li>
+                        <li><a href="#contact" class="nav-link text-gray-700 hover:text-sepia-accent transition-colors duration-200">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Home (Hero Section) -->
+        <section id="home" class="min-h-[calc(100vh-4rem)] flex items-center py-20">
+            <div class="container mx-auto max-w-6xl px-4 md:px-6 grid md:grid-cols-2 gap-12 items-center">
+                <!-- Hero Text Content -->
+                <div class="text-center md:text-left">
+                    <span class="text-sm font-medium text-gray-600">gigs - Startup</span>
+                    <h1 class="text-5xl md:text-7xl font-serif font-bold text-sepia-dark mt-2">
+                        Photography Workshop Page
+                    </h1>
+                    <p class="text-lg text-gray-700 mt-6">
+                        Capture the world through your lens. Join our workshop to master the art of photography, from fundamentals to advanced techniques.
+                    </p>
+                    <p class="text-sm text-gray-500 mt-4">
+                        Posted at: 23-10-2025
+                    </p>
+                    <!-- Learning CTA -->
+                    <a href="#info" class="mt-8 inline-block bg-sepia-accent text-sepia-light font-medium py-3 px-8 rounded-lg shadow-md hover:bg-sepia-dark transition-all duration-300 transform hover:scale-105">
+                        Start Learning Today
+                    </a>
+                </div>
+
+                <!-- Hero Image Placeholder -->
+                <div class="w-full h-80 md:h-[500px] bg-gray-300 rounded-lg shadow-xl overflow-hidden">
+                    <img src="https://placehold.co/600x500/AFA08C/4A2F1D?text=Photography+Hero+Image" 
+                         alt="Photographer holding a camera" 
+                         class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- Workshop Info Section -->
+        <section id="info" class="py-24 bg-white">
+            <div class="container mx-auto max-w-6xl px-4 md:px-6">
+                <div class="text-center max-w-3xl mx-auto">
+                    <h2 class="text-4xl font-serif font-bold text-sepia-dark">About the Workshop</h2>
+                    <p class="text-lg text-gray-700 mt-4">
+                        This intensive workshop is designed for beginners and enthusiasts alike. We'll cover everything from camera settings and composition to lighting and post-processing.
+                    </p>
+                </div>
+
+                <!-- Workshop Details -->
+                <div class="grid md:grid-cols-3 gap-8 mt-16">
+                    <!-- Detail Card 1 -->
+                    <div class="bg-sepia-light p-6 rounded-lg shadow-md text-center">
+                        <h3 class="text-xl font-serif font-bold text-sepia-accent">What You'll Learn</h3>
+                        <ul class="text-left mt-4 space-y-2 text-gray-700">
+                            <li>- Manual camera controls (ISO, Aperture, Shutter Speed)</li>
+                            <li>- Principles of composition and lighting</li>
+                            <li>- Introduction to photo editing</li>
+                            <li>- Portrait and landscape techniques</li>
+                        </ul>
+                    </div>
+                    <!-- Detail Card 2 -->
+                    <div class="bg-sepia-light p-6 rounded-lg shadow-md text-center">
+                        <h3 class="text-xl font-serif font-bold text-sepia-accent">Workshop Schedule</h3>
+                        <p class="mt-4 text-gray-700">
+                            <strong>Date:</strong> November 15-16, 2025<br>
+                            <strong>Time:</strong> 9:00 AM - 5:00 PM<br>
+                            <strong>Location:</strong> Downtown Arts Center
+                        </p>
+                    </div>
+                    <!-- Detail Card 3 -->
+                    <div class="bg-sepia-light p-6 rounded-lg shadow-md text-center">
+                        <h3 class="text-xl font-serif font-bold text-sepia-accent">What to Bring</h3>
+                        <p class="mt-4 text-gray-700">
+                            A DSLR or mirrorless camera is recommended, but a smartphone with manual controls will also work. Don't forget a notebook and your creativity!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="py-24">
+            <div class="container mx-auto max-w-6xl px-4 md:px-6">
+                <div class="text-center max-w-3xl mx-auto">
+                    <h2 class="text-4xl font-serif font-bold text-sepia-dark">Student Gallery</h2>
+                    <p class="text-lg text-gray-700 mt-4">
+                        See what our past students have created.
+                    </p>
+                </div>
+
+                <!-- Image Grid -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16">
+                    <div class="h-64 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://placehold.co/400x400/D4C0A8/4A2F1D?text=Sepia+Landscape" alt="Sepia toned landscape" class="w-full h-full object-cover">
+                    </div>
+                    <div class="h-64 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://placehold.co/400x400/AFA08C/4A2F1D?text=B&W+Portrait" alt="Black and white portrait" class="w-full h-full object-cover">
+                    </div>
+                    <div class="h-64 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://placehold.co/400x400/D4C0A8/4A2F1D?text=Sepia+Street" alt="Sepia toned street photography" class="w-full h-full object-cover">
+                    </div>
+                    <div class="h-64 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://placehold.co/400x400/AFA08C/4A2F1D?text=B&W+Architecture" alt="Black and white architecture" class="w-full h-full object-cover">
+                    </div>
+                    <div class="h-64 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://placehold.co/400x400/AFA08C/4A2F1D?text=B&W+Nature" alt="Black and white nature" class="w-full h-full object-cover">
+                    </div>
+                    <div class="h-64 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://placehold.co/400x400/D4C0A8/4A2F1D?text=Sepia+Detail" alt="Sepia toned macro shot" class="w-full h-full object-cover">
+                    </div>
+                    <div class="h-64 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://placehold.co/400x400/AFA08C/4A2F1D?text=B&W+Action" alt="Black and white action shot" class="w-full h-full object-cover">
+                    </div>
+                    <div class="h-64 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://placehold.co/400x400/D4C0A8/4A2F1D?text=Sepia+Portrait" alt="Sepia toned portrait" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 bg-white">
+            <div class="container mx-auto max-w-3xl px-4 md:px-6">
+                <div class="text-center">
+                    <h2 class="text-4xl font-serif font-bold text-sepia-dark">Get in Touch</h2>
+                    <p class="text-lg text-gray-700 mt-4">
+                        Have questions? Fill out the form below and we'll get back to you.
+                    </p>
+                </div>
+
+                <!-- Contact Form -->
+                <form class="mt-12 space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                        <input type="text" id="name" name="name" class="mt-1 block w-full py-3 px-4 rounded-lg border-gray-300 shadow-sm focus:border-sepia-accent focus:ring-sepia-accent">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                        <input type="email" id="email" name="email" class="mt-1 block w-full py-3 px-4 rounded-lg border-gray-300 shadow-sm focus:border-sepia-accent focus:ring-sepia-accent">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                        <textarea id="message" name="message" rows="4" class="mt-1 block w-full py-3 px-4 rounded-lg border-gray-300 shadow-sm focus:border-sepia-accent focus:ring-sepia-accent"></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="mt-4 inline-block bg-sepia-accent text-sepia-light font-medium py-3 px-10 rounded-lg shadow-md hover:bg-sepia-dark transition-all duration-300 transform hover:scale-105">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-sepia-dark text-sepia-light py-12">
+        <div class="container mx-auto max-w-6xl px-4 md:px-6 text-center">
+            <p>&copy; 2025 Photography Workshop. All rights reserved.</p>
+            <p class="text-sm text-gray-400 mt-2">gigs - Startup</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
