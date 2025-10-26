@@ -22,12 +22,13 @@ How to View
 
 The live site is deployed using GitHub Pages at:
 
-[INSERT YOUR GITHUB PAGES URL HERE]
+" https://tawfiksharaf.github.io/Photography-Workshop/ "
 
 Files
 
 index.html: The main HTML structure.
 
 style.css: Custom CSS rules (e.g., active nav link style).
+
 
 script.js: Vanilla JavaScript for the scroll-based navigation highlighting.
